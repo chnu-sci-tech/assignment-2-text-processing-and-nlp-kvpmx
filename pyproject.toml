@@ -1,0 +1,20 @@
+[project]
+name = "assignment-2-text-processing-and-nlp-kvpmx"
+version = "0.1.0"
+description = "Maksym Kovpak. Group 501"
+requires-python = ">=3.10"
+dependencies = [
+    "autocorrect>=2.6.1",
+    "gensim>=4.4.0",
+    "ipykernel>=7.1.0",
+    "matplotlib>=3.10.7",
+    "nltk>=3.9.2",
+    "numpy>=2.2.6",
+    "pandas>=2.3.3",
+    "wordcloud>=1.9.4",
+]
+
+[dependency-groups]
+dev = [
+    "ruff>=0.14.4",
+]
